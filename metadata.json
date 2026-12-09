@@ -1,0 +1,6 @@
+{
+  "name": "MNM Beanuts",
+  "description": "Offline-ready peanut and groundnut wholesale business manager for stock, shop sales, payments, and accounts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
